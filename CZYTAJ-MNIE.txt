@@ -1,0 +1,6 @@
+Jak zrobić APK (bez instalowania Android Studio):
+1. Załóż darmowe konto na github.com i utwórz nowe repozytorium (np. homemass).
+2. Wgraj do niego CAŁĄ zawartość tego folderu (razem z ukrytym folderem .github) - przycisk Add file > Upload files.
+3. Wejdź w zakładkę Actions > Build APK > Run workflow. Po ok. 5-8 minutach pojawi się artefakt HomeMass-APK.
+4. Pobierz go na telefon (ZIP z plikiem app-debug.apk), rozpakuj i zainstaluj (zezwól na instalację z nieznanych źródeł).
+Dane (serie, waga, kreatyna) zapisują się w pamięci aplikacji na telefonie.
